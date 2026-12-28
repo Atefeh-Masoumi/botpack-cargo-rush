@@ -1,0 +1,20 @@
+{
+  "levelNumber": 4,
+  "name": "Cargo Bot",
+  "isBoss": false,
+  "chunkSize": 4,
+  "linkedPairs": 1,
+  "mysteryCount": 2,
+  "iceRatio": 0.0,
+  "vipCount": 1,
+  "grid": [
+    "...O.O...",
+    "..BBBBB..",
+    ".BYYYYYB.",
+    ".BYPBPYB.",
+    ".BYYYYYB.",
+    "..GGGGG..",
+    ".PGGGGGP.",
+    "..OO.OO.."
+  ]
+}

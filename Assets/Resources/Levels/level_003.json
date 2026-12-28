@@ -1,0 +1,20 @@
+{
+  "levelNumber": 3,
+  "name": "Magic Shroom",
+  "isBoss": false,
+  "chunkSize": 4,
+  "linkedPairs": 1,
+  "mysteryCount": 0,
+  "iceRatio": 0.0,
+  "vipCount": 1,
+  "grid": [
+    "..RRRRR..",
+    ".RRYRRYR.",
+    "RRRRRRRRR",
+    "RYYRRRYYR",
+    "..GGGGG..",
+    "..GBBBG..",
+    "..GBBBG..",
+    "..GGGGG.."
+  ]
+}

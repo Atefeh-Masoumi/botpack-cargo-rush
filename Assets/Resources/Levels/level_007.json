@@ -1,0 +1,20 @@
+{
+  "levelNumber": 7,
+  "name": "Sweet Cake",
+  "isBoss": false,
+  "chunkSize": 5,
+  "linkedPairs": 2,
+  "mysteryCount": 3,
+  "iceRatio": 0.2,
+  "vipCount": 2,
+  "grid": [
+    "....R....",
+    "...RRR...",
+    "..PPPPP..",
+    ".PYYPYYP.",
+    "PPPPPPPPP",
+    ".GOOGOGG.",
+    ".GOGOGOG.",
+    "..OOOOO.."
+  ]
+}

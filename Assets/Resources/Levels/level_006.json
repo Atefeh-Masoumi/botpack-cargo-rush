@@ -1,0 +1,19 @@
+{
+  "levelNumber": 6,
+  "name": "Retro Pad",
+  "isBoss": false,
+  "chunkSize": 5,
+  "linkedPairs": 2,
+  "mysteryCount": 2,
+  "iceRatio": 0.12,
+  "vipCount": 1,
+  "grid": [
+    ".BBBBBBB.",
+    "BPBBBBPRB",
+    "BPPBBORRB",
+    "BPBBBBGYB",
+    "BBBBBBBBB",
+    ".BB...BB.",
+    ".BB...BB."
+  ]
+}

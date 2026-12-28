@@ -1,0 +1,22 @@
+{
+  "levelNumber": 8,
+  "name": "Star Rocket",
+  "isBoss": true,
+  "chunkSize": 6,
+  "linkedPairs": 2,
+  "mysteryCount": 3,
+  "iceRatio": 0.18,
+  "vipCount": 2,
+  "grid": [
+    "....RR....",
+    "...RRRR...",
+    "...BYYB...",
+    "..BBYYBB..",
+    "..BPPPPB..",
+    ".BBPGGPBB.",
+    ".OOBPPBOO.",
+    "OO.BBBB.OO",
+    "...YOOY...",
+    "...OOOO..."
+  ]
+}

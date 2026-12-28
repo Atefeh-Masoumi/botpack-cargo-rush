@@ -1,0 +1,20 @@
+{
+  "levelNumber": 5,
+  "name": "Frost Pine",
+  "isBoss": false,
+  "chunkSize": 5,
+  "linkedPairs": 1,
+  "mysteryCount": 2,
+  "iceRatio": 0.16,
+  "vipCount": 1,
+  "grid": [
+    "..G.G.G..",
+    "...GGG...",
+    "..YYYYY..",
+    ".YOYYOY..",
+    ".YYOYYOY.",
+    ".YOYYOY..",
+    ".YYOYYOY.",
+    "..PPPPP.."
+  ]
+}

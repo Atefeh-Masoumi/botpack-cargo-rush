@@ -1,0 +1,19 @@
+{
+  "levelNumber": 2,
+  "name": "Little Chick",
+  "isBoss": false,
+  "chunkSize": 4,
+  "linkedPairs": 0,
+  "mysteryCount": 0,
+  "iceRatio": 0.0,
+  "vipCount": 1,
+  "grid": [
+    "..YYY..",
+    ".YYYYY.",
+    ".YBYBY.",
+    "YYOOYY.",
+    "GGYYYYG",
+    ".GYYYYG",
+    "..OO.OO"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "levelNumber": 1,
+  "name": "Sunny Heart",
+  "isBoss": false,
+  "chunkSize": 4,
+  "linkedPairs": 0,
+  "mysteryCount": 0,
+  "iceRatio": 0.0,
+  "vipCount": 0,
+  "grid": [
+    ".RR.RR.",
+    "RRRRRRR",
+    "RYYYYYR",
+    "RYBBBYR",
+    ".RBBBR.",
+    "..RBR..",
+    "...R..."
+  ]
+}
